@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Photo Vault</h1>
+<p>Protect your photos with a password!</p>
+
+<h2>Select an Image</h2>
+<input type="file" id="imageInput" accept="image/*,.enc">
+<h2>Enter Password</h2>
+<input type="password" id="passwordInput" placeholder="Enter password">
+
+<h2>Choose an Action</h2>
+<button id="encryptButton">Encrypt Image</button>
+<button id="decryptButton">Decrypt Image</button>
+<p id="statusMessage" role="status" aria-live="polite"></p>
+<script src="script.js"></script>
+</body>
+</html>
